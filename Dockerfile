@@ -87,7 +87,7 @@ LABEL \
     org.csinparallel.documentation="https://github.com/rabstolaf/jobeinabox" \
     org.csinparallel.source="https://github.com/rabstolaf/jobeinabox" 
 
-RUN ln -s /shared/pdc_task.php /var/www/html/jobe/application/libraries/
+RUN ln -s /shared/PDCTask.php /var/www/html/jobe/app/Libraries/
 
 # Expose apache
 EXPOSE 80
