@@ -72,6 +72,7 @@ RUN ln -snf /usr/share/zoneinfo/"$TZ" /etc/localtime && \
     git clone https://github.com/trampgeek/jobe.git /var/www/html/jobe && \
     apache2ctl start && \
     cd /var/www/html/jobe && \
+    git switch --detach 0c16fe0 && \
     /usr/bin/python3 /var/www/html/jobe/install && \
     chown -R ${APACHE_RUN_USER}:${APACHE_RUN_GROUP} /var/www/html && \
     apt-get -y autoremove --purge && \
@@ -82,8 +83,8 @@ LABEL \
     org.csinparallel.authors="rab@stolaf.edu" \
     org.csinparallel.title="JobeInABox_RSBE" \
     org.csinparallel.description="Version of JobeInABox for Runestone Backend, to support PDC books" \
-    org.csinparallel.documentation="https://github.com/rabstolaf/jobeinabox" \
-    org.csinparallel.source="https://github.com/rabstolaf/jobeinabox" 
+    org.csinparallel.documentation="https://github.com/csinparallel/jobeinabox" \
+    org.csinparallel.source="https://github.com/csinparallel/jobeinabox" 
 
 RUN ln -s /shared/pdc_task.php /var/www/html/jobe/application/libraries/
 
